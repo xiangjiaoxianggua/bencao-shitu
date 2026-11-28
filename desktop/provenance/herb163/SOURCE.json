@@ -1,0 +1,23 @@
+{
+  "model": "mengze666/Image-recognition-of-Chinese-herbal-medicine",
+  "author": "mengze666",
+  "commit": "a1cd34754ab6e7441a4343e82daae3ae71b27c12",
+  "license": "Apache-2.0 (upstream repository, including the in-repository ONNX file)",
+  "license_page": "https://github.com/mengze666/Image-recognition-of-Chinese-herbal-medicine/blob/a1cd34754ab6e7441a4343e82daae3ae71b27c12/LICENSE",
+  "weights": {
+    "file": "model.onnx",
+    "source": "https://raw.githubusercontent.com/mengze666/Image-recognition-of-Chinese-herbal-medicine/a1cd34754ab6e7441a4343e82daae3ae71b27c12/static/models/model.onnx",
+    "sha256": "c163cbb81c1dcd2489d3de8b1e6f2626cd16b48dabaac7f9cf031b590319d2ae",
+    "size": 95624927,
+    "distribution": "Pinned upstream release"
+  },
+  "labels": {
+    "file": "labels.json",
+    "source": "https://github.com/mengze666/Image-recognition-of-Chinese-herbal-medicine/blob/a1cd34754ab6e7441a4343e82daae3ae71b27c12/static/json/label.json",
+    "source_sha256": "0c1f2e66ff340fc7fc8eaaacc4769dc2c019c8850cfa0c53c9678c93c2488423",
+    "change": "Map numerical class IDs to names while preserving upstream spelling.",
+    "sha256": "2a56f3cbdbbbbb3af4a142f2d5edf58c910cb45af03c4b88192b66aa552c3d0a"
+  },
+  "reference_preprocessing": "https://github.com/mengze666/Image-recognition-of-Chinese-herbal-medicine/blob/a1cd34754ab6e7441a4343e82daae3ae71b27c12/app/utils/image.py",
+  "architecture": "PaddleX ResNet-50 exported as ONNX; read the final affine layer to retrieve logits"
+}

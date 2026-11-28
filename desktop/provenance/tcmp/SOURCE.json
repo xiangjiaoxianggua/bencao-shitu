@@ -1,0 +1,24 @@
+{
+  "model": "winycg/TCMP_CLS_MODEL",
+  "author": "winycg (Chuanguang Yang), TCMP-300 authors",
+  "paper": "https://doi.org/10.1038/s41597-025-05522-7",
+  "license": "Apache-2.0",
+  "weight_license_page": "https://huggingface.co/winycg/TCMP_CLS_MODEL/tree/645540e930b37a6babd725a60d01d49a5c110a7d",
+  "weights": {
+    "file": "pytorch_model.bin",
+    "source": "https://huggingface.co/winycg/TCMP_CLS_MODEL/resolve/645540e930b37a6babd725a60d01d49a5c110a7d/pytorch_model.bin",
+    "sha256": "125264387a1bb1ea6a624cd4e8e6ca5c65f1ea876827f37624461dcebdcd4414",
+    "size": 96801869,
+    "distribution": "Pinned upstream release"
+  },
+  "labels": {
+    "file": "labels.json",
+    "source": "https://huggingface.co/spaces/winycg/TCMPRecognition/blob/204d8c4fdf8eb75b2456b1ec23b017d059b9d354/app.py",
+    "source_sha256": "0f50739ddc33cd5713d8a941263c3e74f161d04f79767be13429058a7e9c04a5",
+    "source_license": "https://huggingface.co/spaces/winycg/TCMPRecognition/blob/204d8c4fdf8eb75b2456b1ec23b017d059b9d354/README.md",
+    "change": "Keep class_name order and extract the final parenthesized Chinese name of each entry.",
+    "sha256": "184d92ee5b73ef3af6c87006e38e310d645bb3b65c32f83381bfc2591ae1d611"
+  },
+  "architecture": "torchvision ResNet-50 with 300 output classes",
+  "reference_input": "RGB, resize shorter side to 256, center crop 224, ImageNet normalization"
+}

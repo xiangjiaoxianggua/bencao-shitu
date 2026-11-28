@@ -1,0 +1,6 @@
+__pycache__/
+*.py[cod]
+.venv/
+desktop/work/
+desktop/results/
+desktop/data/

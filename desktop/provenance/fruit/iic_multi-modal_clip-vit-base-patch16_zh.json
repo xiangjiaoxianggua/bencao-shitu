@@ -1,0 +1,49 @@
+{
+  "source": "https://www.modelscope.cn/api/v1/models/iic/multi-modal_clip-vit-base-patch16_zh",
+  "meta": {
+    "License": "Apache License 2.0",
+    "LicenseLink": "",
+    "LicenseName": "",
+    "ModelType": [],
+    "Name": "multi-modal_clip-vit-base-patch16_zh",
+    "Path": "iic"
+  },
+  "files": [
+    {
+      "Path": "README.md",
+      "Sha256": "5f1c36a4bf8632f43f14d986fd360df43bc06267c82448da9096a9b666017a28",
+      "Revision": "2cde3ccb200556a653d3e02e4c606793913d09a5",
+      "Size": 10620
+    },
+    {
+      "Path": "configuration.json",
+      "Sha256": "e3db1377bd254b59efc750519c47144f3d0c4abb6e6d0f886041642f30917e06",
+      "Revision": "ad8c6c743a7c572f9d8028666c45d3a122cb3467",
+      "Size": 200
+    },
+    {
+      "Path": "pytorch_model.bin",
+      "Sha256": "7198e28a6741c77c78df6ada4f4071aedb3ee3c57425f5fff0cf8603bc04a14d",
+      "Revision": "e6d9ca1cf467fb979d8511ed8349d29bdfd8ea1b",
+      "Size": 755560569
+    },
+    {
+      "Path": "text_model_config.json",
+      "Sha256": "c011e9e0e6b1822a9656a50714f9aa93d1235b6715637d9ba3359efc3c588519",
+      "Revision": "bb586dfa2e1d4740853ea942f363860e5db501b7",
+      "Size": 394
+    },
+    {
+      "Path": "vision_model_config.json",
+      "Sha256": "01c1c8795884b64e7ee5ee0e6185189c63c48e41cd666553a22b36940fa3998a",
+      "Revision": "bb586dfa2e1d4740853ea942f363860e5db501b7",
+      "Size": 132
+    },
+    {
+      "Path": "vocab.txt",
+      "Sha256": "45bbac6b341c319adc98a532532882e91a9cefc0329aa57bac9ae761c27b291c",
+      "Revision": "ad8c6c743a7c572f9d8028666c45d3a122cb3467",
+      "Size": 109540
+    }
+  ]
+}

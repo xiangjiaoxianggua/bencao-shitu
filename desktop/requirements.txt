@@ -1,0 +1,13 @@
+torch==2.12.0
+torchvision==0.27.0
+transformers==5.12.0
+huggingface-hub==1.19.0
+tokenizers==0.22.2
+safetensors==0.8.0
+numpy==2.3.5
+Pillow==12.2.0
+opencv-contrib-python==4.10.0.84
+scipy==1.17.1
+scikit-image==0.26.0
+paddleocr==3.7.0
+paddlepaddle==3.3.1

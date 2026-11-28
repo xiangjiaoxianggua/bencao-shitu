@@ -1,0 +1,883 @@
+{
+  "dataset": "Ningbo Traditional Chinese Medicine Chinese Herb Medicine Dataset v3, Dataset 2",
+  "doi": "10.17632/2kjmzjyrmd.3",
+  "license": "CC BY 4.0",
+  "authors": [
+    "Dingcheng Tian",
+    "Cui Zhou",
+    "Yu Wang",
+    "Ruyi Zhang",
+    "Yudong Yao"
+  ],
+  "processing": "EXIF transpose, RGB, longest edge at most 256 px, Lanczos, JPEG quality 92. Each reference yields a 768-D normalized DINOv2-Small vector.",
+  "members": [
+    {
+      "id": "40c399c5-5bdd-4800-afa4-f61c6f750afe",
+      "name": "草豆蔻",
+      "filename": "Alpiniae Katsumadai Semen0.jpg",
+      "original_sha256": "571e5738ea835c39bcd7188e97c1f0546e0e2870c30eb32196cc0c225eb0113d",
+      "thumbnail_sha256": "2d39da01f44d0342c25e57dc79f7ff8af3a47feeac50efe7679d2bbad8b1ef00"
+    },
+    {
+      "id": "5b9fdef1-b3bd-4244-9004-b0749d1b266a",
+      "name": "草豆蔻",
+      "filename": "Alpiniae Katsumadai Semen1.jpg",
+      "original_sha256": "a2d99834745adcd2924cf77a6fdea6f23198a01e17842d3fb69709b2c8e9cfdf",
+      "thumbnail_sha256": "35999e8feb0f5ad019f45246e6265ded74f239ee52542963c227418cf9e73818"
+    },
+    {
+      "id": "1ef0c7be-11bf-4a5f-bd39-a586c41f46a3",
+      "name": "草豆蔻",
+      "filename": "Alpiniae Katsumadai Semen4.jpg",
+      "original_sha256": "e8c4072e60c29d00bab07f72e2064caf99f95bfb59a765f5cf7383b487a65aa0",
+      "thumbnail_sha256": "a921318abcb355dc50268a32c8e5c0cb0763af59612a71b31c6658be4ef297a8"
+    },
+    {
+      "id": "636a7404-86a5-4b8e-9f14-d09c84ed74e2",
+      "name": "草豆蔻",
+      "filename": "Alpiniae Katsumadai Semen5.jpg",
+      "original_sha256": "6e13edf10886e05ae9863594845868795d41a99dacf5cd1c63ef81be6471debf",
+      "thumbnail_sha256": "d2eab02cfb54c8da9919db47b574991d878c376f61e14ae0769d50e132bf0122"
+    },
+    {
+      "id": "4e026d87-d1e7-4d9d-a1df-352ed63c81bf",
+      "name": "草豆蔻",
+      "filename": "Alpiniae Katsumadai Semen8.jpg",
+      "original_sha256": "f8d732116756d4ea8fd323c956c58163d0953a94e48468b2aa8a4ff422d81c44",
+      "thumbnail_sha256": "2ba676319f4bb0d26618257de3fdeb887a99aaf3a1b46728c464a1d38b294b6c"
+    },
+    {
+      "id": "97d450a4-ace1-488f-8f0b-6b963d3e9066",
+      "name": "草豆蔻",
+      "filename": "Alpiniae Katsumadai Semen9.jpg",
+      "original_sha256": "a99456b27ebac846e7ed468f1b953a8dee60b78a0b9075701dda635b0f036eaa",
+      "thumbnail_sha256": "de3fc8ba2ee1ad305ec149c78d5be9c5a2e17a5c20b550e56297b5a5ab60ca98"
+    },
+    {
+      "id": "2639feac-2a12-49ca-824b-57db3a8815e7",
+      "name": "草豆蔻",
+      "filename": "Alpiniae Katsumadai Semen10.jpg",
+      "original_sha256": "22dd954d4d072dc98864a2137ce7b93d051d0f5eaa7c12aa2232bac785d2bcf9",
+      "thumbnail_sha256": "b7018b74c3c8a75f4688290304e0c54b0361bafb4de2d98e9f9b1db8aea7c96f"
+    },
+    {
+      "id": "4874d9a3-a273-47d0-97cc-91dd4abfb29e",
+      "name": "草豆蔻",
+      "filename": "Alpiniae Katsumadai Semen13.jpg",
+      "original_sha256": "d3d9fd265706dc10ca69243cc0c11f2620fefb223ce4f09348704e1ea60d8ec2",
+      "thumbnail_sha256": "ff6020b77dcca7d6e9af7e69f97ae366f111be6267dd6dfb0be49d660c8b5b61"
+    },
+    {
+      "id": "06880f97-c1b2-4252-b5ae-77f3d5700c20",
+      "name": "砂仁",
+      "filename": "Amomi Fructus0.jpg",
+      "original_sha256": "c06ad99a16db1a8430d0afbb341e163b87bf8456de949d364a696c7358acdf31",
+      "thumbnail_sha256": "bfb2f3e3fb42b71f0acdf868d192a1c5500e8524e34772e13c0b479f4f4d350b"
+    },
+    {
+      "id": "4eb1df9d-6f34-49bc-97c2-db7b178acd79",
+      "name": "砂仁",
+      "filename": "Amomi Fructus5.jpg",
+      "original_sha256": "41ecbe89b354f327b6d05c3f0d78f4af570c1f7d117f2f9e7a346d04c510aaea",
+      "thumbnail_sha256": "2f2d1b1a9a2f70c3c66a2aceb44f11678cc2f808a1f713be6cd5e10af5693b72"
+    },
+    {
+      "id": "f82bca1a-40f6-43a4-8313-edaf1d70795e",
+      "name": "砂仁",
+      "filename": "Amomi Fructus8.jpg",
+      "original_sha256": "7d631bced0a22415fa19dbb8d275e683f9912312e9e3f8091b4fa4a0c4483154",
+      "thumbnail_sha256": "c43c328634b562dc842035097bd189787cb0f2ec5337f398afffbc3e0820461d"
+    },
+    {
+      "id": "1b79649d-b74a-4bb2-b9bf-77fda561295b",
+      "name": "砂仁",
+      "filename": "Amomi Fructus10.jpg",
+      "original_sha256": "1ffebdf3a766245febe79b1efba3672c4740d8c3f83bfb382332421c96119294",
+      "thumbnail_sha256": "4ee824e058c9e51471beb69d44355478b420d6cfdb5c282a99bdb9d2a35a66c4"
+    },
+    {
+      "id": "e53ffd6f-d303-491c-91d4-64a95bffeb61",
+      "name": "砂仁",
+      "filename": "Amomi Fructus13.jpg",
+      "original_sha256": "e1856f0ece494ce1ada9ab2e0a2922e8ac9c7e8ddb05816b3e330ffd0a04ed36",
+      "thumbnail_sha256": "86711bad99b503a6518a59bb330a4afce296a03a5aefcc8860eaca191df670e8"
+    },
+    {
+      "id": "d5e37dd9-1a0e-4ab5-8331-845621f12c74",
+      "name": "豆蔻",
+      "filename": "Amomi Fructus Rotundus0.jpg",
+      "original_sha256": "ea3ba8b744cd4a5e0f575bbd43092dcf29d2a46eeb0a3df6c42bc3f4474b6b96",
+      "thumbnail_sha256": "db423bd5fb0602cc478051dbd3212b3cd38b56b116b7383f195012b55dd15778"
+    },
+    {
+      "id": "44c5e51c-d574-4a05-81c6-6d32a82318a0",
+      "name": "豆蔻",
+      "filename": "Amomi Fructus Rotundus5.jpg",
+      "original_sha256": "0760a7e3a01eb89a55e53b583abd7d5103d496147d2e37cd731052baf423911f",
+      "thumbnail_sha256": "98f17877c97e82089def3c2854a8d16e4180c0932771f60b028f3ac22c2d682b"
+    },
+    {
+      "id": "8b9fd9af-b1f4-49b2-8f22-d256c00cb3b1",
+      "name": "豆蔻",
+      "filename": "Amomi Fructus Rotundus8.jpg",
+      "original_sha256": "a5ae933499286458caf6054b502b2b56c05062d2671907945defb1776b969ee7",
+      "thumbnail_sha256": "d64658d5b958ba65bb5600fd61e9735264db1c4d77f5a76e9d2a84bf780c553e"
+    },
+    {
+      "id": "38f92377-abdf-4b6d-8de3-b458f8dd9593",
+      "name": "豆蔻",
+      "filename": "Amomi Fructus Rotundus9.jpg",
+      "original_sha256": "d4923543a9442b74de4a1415afe74c44acfe1888e9bbf239d0be7bbd12b60977",
+      "thumbnail_sha256": "dce691b0a93cf96d1b2ef5f68456e0bb9fa34abc96e61758c63e9e84e3c73899"
+    },
+    {
+      "id": "f85fc4ee-17f0-4a0c-8dc8-714b743b4056",
+      "name": "豆蔻",
+      "filename": "Amomi Fructus Rotundus13.jpg",
+      "original_sha256": "bddbb166b2d4237eebde93233c869c8501ad264b8941c1032e51a1223196a5ae",
+      "thumbnail_sha256": "3beacf13dd9bcb9454a603241533ab97d6956d83caea93763947f23e5ae06f5a"
+    },
+    {
+      "id": "77f474e3-fd68-438e-ac1d-8f597719e427",
+      "name": "苦杏仁",
+      "filename": " Armeniacae Semen Amarum 0.jpg",
+      "original_sha256": "706268be07aae927067ae13fa0d98cf6f7fb9238a6d5a0684f76c4a7ad2adbde",
+      "thumbnail_sha256": "43cf63f386c3ca1f08d77edc28ab311fa2a72d07a650f1dbf7c9153bc8ff37d7"
+    },
+    {
+      "id": "7b2fc87d-ef54-4af7-9a14-37237b7ec8e3",
+      "name": "苦杏仁",
+      "filename": " Armeniacae Semen Amarum 1.jpg",
+      "original_sha256": "e612124cbe2b8a3a03b1b4928ef2b75bdc79042dbcf3e0d54ef27e20d6a93f9c",
+      "thumbnail_sha256": "0a90a9861acc28db022d784fc82a3bb8b6ff050a6d6d93ec544185fb8f06807c"
+    },
+    {
+      "id": "b78f59fc-91e9-4558-9842-b87f22abb0de",
+      "name": "苦杏仁",
+      "filename": " Armeniacae Semen Amarum 5.jpg",
+      "original_sha256": "1a3e05b0cefa8b4d3cecf925fd29c5a5d5b8f446d0371d7f058c953d796401ab",
+      "thumbnail_sha256": "a286a22556786a4c027b41ec423d3b7453dd4ea6f62cc4fe107e8085ebee5b43"
+    },
+    {
+      "id": "ebd542da-e863-4a6f-a8c5-db6c3126ca69",
+      "name": "苦杏仁",
+      "filename": " Armeniacae Semen Amarum 8.jpg",
+      "original_sha256": "fe2148f799b0544fc20348144388ccd12645027d46aa1a9668df86b61047b25d",
+      "thumbnail_sha256": "46c6bf1b12da061dc7f81a7f02a736ecbec7ef01a43fc82c43760f80ab8df199"
+    },
+    {
+      "id": "72fdbab0-58e1-45ce-882f-437acb148dee",
+      "name": "苦杏仁",
+      "filename": " Armeniacae Semen Amarum 9.jpg",
+      "original_sha256": "1421b0c06eaeff056e2817a41fda2a264f0dd06cac4717e14e2479701f627b25",
+      "thumbnail_sha256": "c1ee5af201035a66b8d503f8b704c4801d8954de3e7458f274174f0b3c77fe4d"
+    },
+    {
+      "id": "91a18ee6-3b35-456b-8c27-14c2b9f3e2dd",
+      "name": "苦杏仁",
+      "filename": " Armeniacae Semen Amarum 10.jpg",
+      "original_sha256": "f89482b0e256a70c3b7fa5a9c0283867956810acc973583b7a6d966fdc7f0988",
+      "thumbnail_sha256": "19a90342c8a3e0be0218aa4192fee6132e30f641c46b6f2f2f6c410f5e98a6ce"
+    },
+    {
+      "id": "62b9036c-a76e-41bf-aac7-fc21abc35a19",
+      "name": "苦杏仁",
+      "filename": " Armeniacae Semen Amarum 13.jpg",
+      "original_sha256": "5b22d748387eec3f045cd1513c20a730733c0418ad8b1c7ef09b468293a29e7f",
+      "thumbnail_sha256": "7b91274b6b203973b19f0e458480b7737b4964452dad0d6ecdc304ab7826f714"
+    },
+    {
+      "id": "d0573d3a-29e5-421a-97e9-a68c9f87eaa1",
+      "name": "木瓜",
+      "filename": "Chaenomelis Fructus0.jpg",
+      "original_sha256": "6720fda6777a4b226b5a5a7b98ff2e0abe9b1d599d4a8dac68f88fd94fa76fdb",
+      "thumbnail_sha256": "10e293b580c3c3706fbc9a55087942f8da590c1550df804d80a267f478198e24"
+    },
+    {
+      "id": "d4ffcb52-b98a-4a98-99de-a4f1f481d490",
+      "name": "木瓜",
+      "filename": "Chaenomelis Fructus1.jpg",
+      "original_sha256": "144697e5f8a6a5656b863a54ed9952f3191cf5b162a5b729f882e5af238ffae9",
+      "thumbnail_sha256": "f674e303c952799638d28c905cfc5b13d45e03344677db70fb0db22268f2353c"
+    },
+    {
+      "id": "33afdea9-cede-4bb6-b828-a26ce114dd8e",
+      "name": "木瓜",
+      "filename": "Chaenomelis Fructus4.jpg",
+      "original_sha256": "fb7d9fc4bfbf9d0e6bde88f0d19112cf1aa3b690ece042bc4c16ff63e9ef5ff2",
+      "thumbnail_sha256": "3d09d6de562f2a98e564966b8464b0a1055cdbd5e11f566e1b001f69c9cca89a"
+    },
+    {
+      "id": "53a022d7-7f87-4a55-9ebc-6307e7bfdd2f",
+      "name": "木瓜",
+      "filename": "Chaenomelis Fructus9.jpg",
+      "original_sha256": "b48f138b9fe0f150edde0f9ce45a15d33cc7d942d211d8ff5db30d4b47989f9b",
+      "thumbnail_sha256": "f0a67fd08e6db7498610055b99a5f01e9f1310e15cc1a35ee5d2d80ab2bc0b60"
+    },
+    {
+      "id": "3f904155-1918-4f90-9aff-7791c1332008",
+      "name": "木瓜",
+      "filename": "Chaenomelis Fructus10.jpg",
+      "original_sha256": "cfbf621c63c409db6d0e2000cde0a722a94b5b2988796ed58fb4e72b971f0b61",
+      "thumbnail_sha256": "6bc67154a6f1e21f1d325b1ed4bcb08ab6fa73d613ffa8e9790411b890840a39"
+    },
+    {
+      "id": "88687a81-5210-4d6d-9c35-fe003d9703ad",
+      "name": "木瓜",
+      "filename": "Chaenomelis Fructus13.jpg",
+      "original_sha256": "6307339e7dd7e1581e7c534ffe8e109cc0194b9d32f03b8568f03b05cd28d337",
+      "thumbnail_sha256": "334a195b8191bf053889fd04f2361a1f361f25d9cbb55977fba434600d4d2d5c"
+    },
+    {
+      "id": "c22f88af-ad4f-4b9f-8876-5d94d9dc2a33",
+      "name": "山茱萸",
+      "filename": "Corni Fructus0.jpg",
+      "original_sha256": "b6f366424f0ed53b378eb63ea157ed01e8ea083e29fa3cc646ef076a40e035ff",
+      "thumbnail_sha256": "650efa421d1a2f167451b1cc3a8714f89da47dfdce8f8486c20991251bfe0327"
+    },
+    {
+      "id": "defd7cf7-01c6-453f-a711-a988e0c7f266",
+      "name": "山茱萸",
+      "filename": "Corni Fructus1.jpg",
+      "original_sha256": "ffddbe38b8563bb27870a57f0953d04c3599777eafc39445d6737e98b72b3264",
+      "thumbnail_sha256": "f62ad2dc33171ec9bb53b7a118b6b464f67da74f77cf5de986765dddbc4779e0"
+    },
+    {
+      "id": "b74666f2-aa41-4940-b615-86c44f26f3e0",
+      "name": "山茱萸",
+      "filename": "Corni Fructus4.jpg",
+      "original_sha256": "3ee9a706fe13b1f7f52c65c9de67d0c1b28a427387c53f2c0f1ac221e4dec5c0",
+      "thumbnail_sha256": "c514a0b50537f65c34a363f900b20eefa2d1a7717aa27f423835b68004507125"
+    },
+    {
+      "id": "93c5b317-b3a6-4981-b314-d969b659dae3",
+      "name": "山茱萸",
+      "filename": "Corni Fructus5.jpg",
+      "original_sha256": "c1934495b522f8767b1e76ef330c6989f4f4bc316f3384b20da0bc2b251c5665",
+      "thumbnail_sha256": "a3f8186aacf723a999bb401e497795b5d8653696b68ac80b0efeb07ca0b6d218"
+    },
+    {
+      "id": "384ef1ed-7b2c-4917-871e-4a643d3dc4da",
+      "name": "山茱萸",
+      "filename": "Corni Fructus8.jpg",
+      "original_sha256": "792b9751b0dbdc2539756a6dbbec2776f915660475d6e0ac3ce6359e46aa69c6",
+      "thumbnail_sha256": "eb09f7e18758f53b246df08c22fc09199753639ce736ad955ba635965b79df36"
+    },
+    {
+      "id": "7f54a405-2702-4fc6-8b3d-34f4a5d262cf",
+      "name": "山茱萸",
+      "filename": "Corni Fructus10.jpg",
+      "original_sha256": "17c75f524ce71e28e302589f8bee107661879d6d34c9a9372ea56d833e2ecbc0",
+      "thumbnail_sha256": "18b6424ae2f5c76f2e4ec08a0115e74dba7fdda2dc3991cb07317f854c4db971"
+    },
+    {
+      "id": "3f734f58-e9a1-4d44-b9d8-1164e35e1244",
+      "name": "山茱萸",
+      "filename": "Corni Fructus13.jpg",
+      "original_sha256": "f8d4ed9cbc3033a1d043038fbd30d6be884a612e368e30beffa2a6bf2f8f00e5",
+      "thumbnail_sha256": "f3a7db69e743c090299eaf5b5d135e157890ba6752cdc00257072341c722f69c"
+    },
+    {
+      "id": "eefee696-1da4-4ef1-8e64-92a3396e464c",
+      "name": "山楂",
+      "filename": "Crataegi Fructus0.jpg",
+      "original_sha256": "4e4e33a2e871131ff1f645b34b20aed37dbd5e5ead69035e5ec2d29029ddba7a",
+      "thumbnail_sha256": "9782950a3d53260d7de955d91f30bb1f90f96048ad8c3ece15874893c57f3d1e"
+    },
+    {
+      "id": "4396ae66-be45-46b1-a814-69f744b5912b",
+      "name": "山楂",
+      "filename": "Crataegi Fructus1.jpg",
+      "original_sha256": "aa9319ff60084d6bf595c1252bde12cdcf5d74b368294c2c788e26412074167d",
+      "thumbnail_sha256": "ee29724e572037af55a97dd203a7afcac5b9a45973247b9df8f2b2b67a80fa93"
+    },
+    {
+      "id": "09db4c9a-5936-4932-86d5-9a14ec0bdab6",
+      "name": "山楂",
+      "filename": "Crataegi Fructus4.jpg",
+      "original_sha256": "da2162a2c927be5b741ea960ddde0803d4a7c986ce729a1ae6d191e259577ede",
+      "thumbnail_sha256": "bf2dc96e28aab017c9fe05947ddf5f2fd9cb4d29677a19a95383a46834db3d70"
+    },
+    {
+      "id": "ed285cd3-1585-4930-b274-4904a74f59fb",
+      "name": "山楂",
+      "filename": "Crataegi Fructus5.jpg",
+      "original_sha256": "4922fe8b21b381b3b78c5cc7cec49ecad8b1a6cb8d674a0473873a4ed5415b99",
+      "thumbnail_sha256": "ac7f174046d9ae807775c1633a2f3f5c93d08c68a9c8271ca0a700cdc74589aa"
+    },
+    {
+      "id": "b3c47a65-27d4-4cd6-a099-559e3ae4ee91",
+      "name": "山楂",
+      "filename": "Crataegi Fructus8.jpg",
+      "original_sha256": "37e713e984c67d2fd55d98001c9e7b5be940788db88c2ce277c0dadc86cc6561",
+      "thumbnail_sha256": "92535f7b0a18770be5aa33a4f0a6ea1cd51d2b7a8388a15c7f93d51c69f72439"
+    },
+    {
+      "id": "2b0235c2-7af8-4bbe-8048-d3f5bba40bff",
+      "name": "山楂",
+      "filename": "Crataegi Fructus9.jpg",
+      "original_sha256": "0f3f90c9db56242deeb0c228b72e0254d1af823c8d492069a1b7b7a88597f384",
+      "thumbnail_sha256": "ae942ff37cdb8480a233b8a69babe0b5e34f19ce5fbf3bcb44c1cd49e8f175dc"
+    },
+    {
+      "id": "ade60047-e54b-447a-b882-96f6bf63e2bc",
+      "name": "山楂",
+      "filename": "Crataegi Fructus10.jpg",
+      "original_sha256": "321ef5b9a21bc31bfa24cd540ec6724a5131f846ba66a44dded2c9595bd51330",
+      "thumbnail_sha256": "de549c8395dfa3d6138ce0ad7b055d44aa0175ae1f38512b62aa117e75f1045c"
+    },
+    {
+      "id": "aa6a6068-ff10-4f78-a2fc-34b235672cec",
+      "name": "小茴香",
+      "filename": "Foeniculi Fructus0.jpg",
+      "original_sha256": "11e6e2ee612779b53ca47762c8ab7047e7af6cb9e1c78be4054817b249fda6d6",
+      "thumbnail_sha256": "011b0bcf796dc8c07a403588466d19d4659200fe21dede939aafd19834f6caf4"
+    },
+    {
+      "id": "dce79af1-77ac-4129-831d-f441522ce359",
+      "name": "小茴香",
+      "filename": "Foeniculi Fructus4.jpg",
+      "original_sha256": "3a90566aa1a057ec85aa0514c7d011e7f1cfe868f536f1cb28658fe466ba0be7",
+      "thumbnail_sha256": "75a5591c04443fb1d9584de63af57a49d53a2221d83cc658779c8b7a463fd911"
+    },
+    {
+      "id": "3effd6e9-96f6-4474-a0bb-794df43db39d",
+      "name": "小茴香",
+      "filename": "Foeniculi Fructus5.jpg",
+      "original_sha256": "d9b363b6f1dfc1f13e60a28d3b6d92f19eaf47be1ae8acb92285a599a9678392",
+      "thumbnail_sha256": "47c50463450010ec8109f317daa8d09b316e7b3b7609e24ac66bbcf1bcf53cd6"
+    },
+    {
+      "id": "d77896e4-b07f-4fde-9ae1-36eaddefa30d",
+      "name": "小茴香",
+      "filename": "Foeniculi Fructus8.jpg",
+      "original_sha256": "2c4c0c2e3fa7949941157e90ab2f1743a593886da87e0cb44331c46c0471871d",
+      "thumbnail_sha256": "f33217dc6d1043bb0087847ca5737f5f3c89b1782d8428a3ca2c4489d043444a"
+    },
+    {
+      "id": "c26bebbd-e7ff-47c3-8243-c0d6a971e2cb",
+      "name": "小茴香",
+      "filename": "Foeniculi Fructus9.jpg",
+      "original_sha256": "bdf4286ad82d2965e0b8a22ef31ffc9f7ec91021126b9173b49971429c659886",
+      "thumbnail_sha256": "d2308d20f790bd136cef9e6134bc168e0c78020b827cc612a3513c11d1fae628"
+    },
+    {
+      "id": "5736af86-2ea1-4dd5-884c-8d570ce1fe60",
+      "name": "小茴香",
+      "filename": "Foeniculi Fructus10.jpg",
+      "original_sha256": "7cc3f07e1c355efc4a33472d88ea8541dca150ef10612e489de44e454a5f7066",
+      "thumbnail_sha256": "53c5f76a6bd4a1a8c0888ede835e6282e0d5fa6943a45901afc346f7d916523d"
+    },
+    {
+      "id": "08800753-8c74-4548-8c63-0fbcdda57540",
+      "name": "小茴香",
+      "filename": "Foeniculi Fructus13.jpg",
+      "original_sha256": "0b1d157afa74eca58b354e0a98b14e5cf6a5afd1d7d1a83719bac7783c621ff8",
+      "thumbnail_sha256": "a9789fbc378de5e2390cb0b3ae4c49e49f96103f4bb620b21d24f9a28fd46f06"
+    },
+    {
+      "id": "3106aa65-34ec-43aa-bc53-87a0008dfdfb",
+      "name": "连翘",
+      "filename": "Forsythiae Fructus1.jpg",
+      "original_sha256": "0ae05fa7c6f09dbeb74ae927a0b178fae148b0696e567d0e70a18744fdcb05e8",
+      "thumbnail_sha256": "09d4cd5945873a8c321d0fa63b117a23bcad7852c89e4087f1ef32c2dc5b1a29"
+    },
+    {
+      "id": "e3dbef54-2173-49f0-87ef-77542cec78fd",
+      "name": "连翘",
+      "filename": "Forsythiae Fructus4.jpg",
+      "original_sha256": "d96a4af9de58a6932b4b71896fc0812b99f97331974e66d591e41419ce90a523",
+      "thumbnail_sha256": "ddd1b460e8730f10fbd43695b258f93c321964a38b67842f216803d1f22d8add"
+    },
+    {
+      "id": "ac7b7a7d-07e4-4100-b363-d79cfaa3c384",
+      "name": "连翘",
+      "filename": "Forsythiae Fructus5.jpg",
+      "original_sha256": "4911fc9d514fe5ffe83486f02153c7827fe9d861b06bd0be8021e2192467ac1b",
+      "thumbnail_sha256": "a128d798ba3d3e97c54bbc19f17b67a2b89148dfa6268d24f1574263b7d9e7b8"
+    },
+    {
+      "id": "080b86db-3951-41bf-98dd-cd1dff745d17",
+      "name": "连翘",
+      "filename": "Forsythiae Fructus8.jpg",
+      "original_sha256": "0e3109e93bc99b8e7f286c5862feef08543d4a2a186fad743092d7642327fb99",
+      "thumbnail_sha256": "1fdde5f0686b80a207ea6ad2cd5d4c88ab3415137f8c75133b257dfc48da3297"
+    },
+    {
+      "id": "b37156d4-97d5-4e2e-9a91-b51f0e66e173",
+      "name": "连翘",
+      "filename": "Forsythiae Fructus9.jpg",
+      "original_sha256": "748d89127f291b47078bfcbd5e84af1e5c02d9e56f7bcddfd191d38e5986ef47",
+      "thumbnail_sha256": "90b558f7a32f18e0ecaf162279518a165b21ed20239e9d4aea0a7064bfde0ebb"
+    },
+    {
+      "id": "c985442d-e012-4a47-82f5-996737311e31",
+      "name": "连翘",
+      "filename": "Forsythiae Fructus10.jpg",
+      "original_sha256": "c0c2be12ea9c83b5c83f3f0a021b52a07a1a94ae5dfb4abbbbff0da9d27ac84c",
+      "thumbnail_sha256": "6a2599fdbd94fb7a025b82d39e893cc9e3b22f4b9bf3358a73655560e8542a92"
+    },
+    {
+      "id": "a937bc79-319e-4164-a45f-fcc4a8dbd8b2",
+      "name": "连翘",
+      "filename": "Forsythiae Fructus13.jpg",
+      "original_sha256": "97d5009163949a9173d0edd71989fca99c98963b4965655a3c74507d50fc84fb",
+      "thumbnail_sha256": "01e973d5ec5a766bd9333a6178034a80725e0630ca41aed8cc9515f96d492cc6"
+    },
+    {
+      "id": "d1a50251-e60c-4a97-b59e-c7bbf2850667",
+      "name": "栀子",
+      "filename": "Gardeniae Fructus4.jpg",
+      "original_sha256": "5902224de33e51aba4534ae66b5cf7cfa85b9324c22e31a8d1dd6a3b89579366",
+      "thumbnail_sha256": "19ab9115b253be4f781416f07d2f0ba323ef36727156d002dcf831c01b12848e"
+    },
+    {
+      "id": "62a5e510-813a-48e6-a35f-eac12df5b2e5",
+      "name": "栀子",
+      "filename": "Gardeniae Fructus8.jpg",
+      "original_sha256": "0d9e77961659875b46bade4afe93a632d407af4491dc5bfe338855fbe04871f7",
+      "thumbnail_sha256": "7652c58e7b8d7cc9ab5928b06dab052a7c535ed6e9ca284a367224612d9e01f2"
+    },
+    {
+      "id": "ebb9b488-d3b0-4e69-91f4-a20b90349575",
+      "name": "栀子",
+      "filename": "Gardeniae Fructus9.jpg",
+      "original_sha256": "fa3c10d2ba2a2dddd3a021436b407f6c064da0ec60a94a6d554810d2c6767849",
+      "thumbnail_sha256": "2c279fd86754357b83dceb12a1a0f2e222550894a30183d3018d044dcbe7bd16"
+    },
+    {
+      "id": "f70bf0de-e6b2-412a-a98b-18cfad11c260",
+      "name": "栀子",
+      "filename": "Gardeniae Fructus10.jpg",
+      "original_sha256": "00985ca8ddaeaba90a9a807f3933eafb194de84f6f6705e689102df598de97eb",
+      "thumbnail_sha256": "0da4cde2dbc7e9c34fab6208447b21064ef52d3a449fcb95bffe4219cad99545"
+    },
+    {
+      "id": "63c72a67-0a81-41d2-9de0-173740eb8be1",
+      "name": "栀子",
+      "filename": "Gardeniae Fructus13.jpg",
+      "original_sha256": "335015476a61933b11b6c3062b96c9afc122df3b84fe6a79614126a77b8b5a67",
+      "thumbnail_sha256": "1ef7683bdc46642dc7725b811d0a7db5010413d48be022bb01eebc2158a66539"
+    },
+    {
+      "id": "551db6fe-2b7a-4203-8793-a7ff9d50f7bf",
+      "name": "地肤子",
+      "filename": "Kochiae Fructus1.jpg",
+      "original_sha256": "9a78593707ee2698a00286e1658a978e6acff12927b9f2f18a0534d45159334c",
+      "thumbnail_sha256": "6f4b104aa8634a4195a88ca6e2b5b741ee56cd40b28f079b1c114d0869394013"
+    },
+    {
+      "id": "d5375e3c-f58c-4cfe-8536-d8c0d595b1c3",
+      "name": "地肤子",
+      "filename": "Kochiae Fructus4.jpg",
+      "original_sha256": "ecab6edddd826f34d8d243fad3844dae3d0888b8c9a636d6c9a28c45baa3d727",
+      "thumbnail_sha256": "9947167a84e1e195fc49d19e074f7bb82bf07625c912aa0ae2af420dc7c57f33"
+    },
+    {
+      "id": "a641a302-81cb-4786-bf3b-04bf5ca8e60e",
+      "name": "地肤子",
+      "filename": "Kochiae Fructus5.jpg",
+      "original_sha256": "c00282cb4fdc29c35479a2328e9783467667f6aac34926750aaae6ac8d81701c",
+      "thumbnail_sha256": "6cff205a50437adb0f8d91a0af3ff57215026bed1ed20cf7a0c8d21f6530edd6"
+    },
+    {
+      "id": "e0ec9766-91a9-4130-9114-b8710db55039",
+      "name": "地肤子",
+      "filename": "Kochiae Fructus8.jpg",
+      "original_sha256": "7ad8b7f06ce9ae8a2168f6d9b9df8d6c258efa6cddbd3affbfce7f8b0f928613",
+      "thumbnail_sha256": "f4401f203d363e06fc0fb82e5bb49add835176a3b8d9254027485051c5f8e282"
+    },
+    {
+      "id": "5155e39f-858c-44e4-a78f-c48ce2156e47",
+      "name": "地肤子",
+      "filename": "Kochiae Fructus9.jpg",
+      "original_sha256": "5a1429d49fc9df137c8c4df61e70247e2daad23467a23fd46f138876f547bf1d",
+      "thumbnail_sha256": "ecce4fc22c8a2463d98864e3d0007174eba2e056793288a73dd380a36cae886e"
+    },
+    {
+      "id": "4a43616c-d5f4-4185-898d-2531d00581cf",
+      "name": "地肤子",
+      "filename": "Kochiae Fructus10.jpg",
+      "original_sha256": "fec735f7e83d916f7453b7774c221550e58f6054c8997be2aa9b6b58d7a3658c",
+      "thumbnail_sha256": "016b93ea7edf4cc335d2051be1301dfcb5e3c8c31d8e37769e28c84bcb381fa2"
+    },
+    {
+      "id": "76dfd724-b64d-4d9f-8cf7-225af02499de",
+      "name": "地肤子",
+      "filename": "Kochiae Fructus13.jpg",
+      "original_sha256": "e2fa1165750951b68bea54e91e94003e06ca7b92c629909d60ad54695c26fa2d",
+      "thumbnail_sha256": "c0c496e4474b6991707a04cc8c8ba47640c0c7ed977ff30f051fb8176453bc06"
+    },
+    {
+      "id": "ef3a7de2-4cdd-4285-8af4-73c4a67259fd",
+      "name": "枸杞子",
+      "filename": "Lycii Fructus0.jpg",
+      "original_sha256": "a788b4c478b7db09db21f8db1a1d32c41ab75015e8b398ca360aa54c49adaa44",
+      "thumbnail_sha256": "e330f7525f8691bbcc4ad2abc757ed9137fd993d5c8c2c64bb39da40c52df0ed"
+    },
+    {
+      "id": "751590a8-578a-468c-a7bc-150a85edefd4",
+      "name": "枸杞子",
+      "filename": "Lycii Fructus4.jpg",
+      "original_sha256": "a3655ec291b359f91dfe34b82e494c0727a37137825ca19fce8f21c0b5d95d71",
+      "thumbnail_sha256": "b22cac63f381748c4b2bed0ba4d81b5a26998f49ce5fb998bec1977d5bd3e15f"
+    },
+    {
+      "id": "173be62c-be9d-4d0a-b609-313d78d85145",
+      "name": "枸杞子",
+      "filename": "Lycii Fructus5.jpg",
+      "original_sha256": "10dafd8433e6e5cc6ef27823c4300859c8726eef981b4937a59a52ca4a816e2b",
+      "thumbnail_sha256": "d36b14c03b50504b2f6c020057cd2fb690af7bb104e4213fa3210e1acea2bd5a"
+    },
+    {
+      "id": "f08a1f42-be0f-4ae3-b3b6-c744160df378",
+      "name": "枸杞子",
+      "filename": "Lycii Fructus8.jpg",
+      "original_sha256": "b480432a77b86e5eb38d3c08772bab108cd023115a6ff04621ff0cce73f2b683",
+      "thumbnail_sha256": "02484aa06b5f228fcc701aac34b6298dda4b32e96d5f007df84ecb0adb3c1c20"
+    },
+    {
+      "id": "992a5a2d-446e-4712-8f73-ae89cdc7ee55",
+      "name": "枸杞子",
+      "filename": "Lycii Fructus9.jpg",
+      "original_sha256": "64acbc2f853a38d194649bf3d16dd0a725d590cd4cd810300f4d5ce7d6b5974b",
+      "thumbnail_sha256": "95a2ba0000897cd6d075be9300e2acfd2c7fbbcb05f7cd7c3e663772edf81c3c"
+    },
+    {
+      "id": "09747320-d395-4e0e-9ef9-22a5f45ad65b",
+      "name": "乌梅",
+      "filename": "Mume Fructus0.jpg",
+      "original_sha256": "3426327dc3279eec5c6676b152153132df58ebd3f4e476a9cc1bb5c487ee3c73",
+      "thumbnail_sha256": "0a496c4d959ae2170c59dc3f6f86587aa818e59a1108301250ea19d3fb678788"
+    },
+    {
+      "id": "fd227757-05b6-441e-99ee-9d33a79e3019",
+      "name": "乌梅",
+      "filename": "Mume Fructus5.jpg",
+      "original_sha256": "318280d9b529cedc4260a51f4d3ba294b6562093af6fd3d2e978bdd1f113dc1a",
+      "thumbnail_sha256": "a02749a2a35496ae54d77bf7f554494993325506dcc27b739b76b90d38d5ac57"
+    },
+    {
+      "id": "7c02b3b4-7153-4933-9a8d-c0bb63ed8625",
+      "name": "乌梅",
+      "filename": "Mume Fructus8.jpg",
+      "original_sha256": "c1bffc76a0e73ea648b767b465aa725a4b63c0c988b8b4459e617c407264dd31",
+      "thumbnail_sha256": "7a5e8708140504a36def4900215d050bc2d48ab5847598d29453a0d21062818c"
+    },
+    {
+      "id": "cd3d7710-8a55-40cd-aab8-bda3d34da0f2",
+      "name": "乌梅",
+      "filename": "Mume Fructus9.jpg",
+      "original_sha256": "badb2a4a4548a113f484fc3b452edbf64d6d992c7861d816dfd63851dde32c28",
+      "thumbnail_sha256": "d75d7ec4b2899cd4dce54d6b64761d576d431314cf927a295600e9b58057dc45"
+    },
+    {
+      "id": "5ab7b978-2152-4543-831a-3f713edeea03",
+      "name": "乌梅",
+      "filename": "Mume Fructus10.jpg",
+      "original_sha256": "097f21e5b50294ba5e7ab105ead7fd06b67bfb47e7fe4ba481bf6c29aff9c0d2",
+      "thumbnail_sha256": "35b2a358471124de0b47911f75504a6798c277eb048cad782d4a16957b568fe7"
+    },
+    {
+      "id": "91ce4a86-59a8-4b3e-8061-1b5a2ee2f361",
+      "name": "乌梅",
+      "filename": "Mume Fructus13.jpg",
+      "original_sha256": "30d87371bc8f596dc87123109a2fca4c9966497e34c564efb101ef74b376788f",
+      "thumbnail_sha256": "b83e0a04c0c29bbeaed70ea858802aa3184b4e91435c5ac75e262f599aeccf2d"
+    },
+    {
+      "id": "bcfd99db-697d-4d77-b04f-27bcdde981cd",
+      "name": "桃仁",
+      "filename": "Persicae Semen0.jpg",
+      "original_sha256": "56e7425a300973d02acbb3bcdc6614208805828c5025e82f53872a643382f835",
+      "thumbnail_sha256": "8d6fa82437b8ffcac6fbdfe160323cba2e24cd19bcdab19a306b44af76fb3da4"
+    },
+    {
+      "id": "cb643dcb-4e47-4c5c-8ee8-7c0abecbccfb",
+      "name": "桃仁",
+      "filename": "Persicae Semen4.jpg",
+      "original_sha256": "f1403e00a7d09a90280e83bc9e8aff7d7b16bda70933b0699bb77aab9a162654",
+      "thumbnail_sha256": "915972f9b13e8da5b6637998a6e37b836c61adfd092aa35109b0df0857d0d555"
+    },
+    {
+      "id": "3ccc10c7-0f37-4573-ac2f-f76071828913",
+      "name": "桃仁",
+      "filename": "Persicae Semen5.jpg",
+      "original_sha256": "7b924607ef4baeeeeea023a6dbf6040eede825b5e3006d801962fce026ca4f97",
+      "thumbnail_sha256": "7d3d6953642d6f9e99cb5fc5629d85b4a37c094ef4dde92cacdd99cdc42e8f37"
+    },
+    {
+      "id": "6ff3a61d-308a-40f8-9dc9-f35c40245d6c",
+      "name": "桃仁",
+      "filename": "Persicae Semen8.jpg",
+      "original_sha256": "a25cbb1366ea14cd1ae5c821e8f736e40323840b5200d7851ffa35de7553fa71",
+      "thumbnail_sha256": "5aab4b5883eb09d0e7414d48a8e7a7fd4d056ff65a127d92242a851c1b8a7a68"
+    },
+    {
+      "id": "712c85ee-deb1-4499-bc55-2d237c33efa6",
+      "name": "桃仁",
+      "filename": "Persicae Semen9.jpg",
+      "original_sha256": "802ac30d3abb7707bb6591d219c3feb1cddb6b6198ae9271132e1438bf0e0793",
+      "thumbnail_sha256": "83f657778c70f0bd997b87781f3d185f3fc5833ac78fe5700bf5ddbb7807f3f7"
+    },
+    {
+      "id": "45bf3796-0d52-49b6-bd86-53db629219ac",
+      "name": "补骨脂",
+      "filename": "Psoraleae Fructus0.jpg",
+      "original_sha256": "17baa81aa92025593c9f79e1d556f8f6dfd6b1064ad18b2fee25ec85d87f39b4",
+      "thumbnail_sha256": "4a554a020a9045323e45e5208919276ca746b1f45169537bec9032dd2e39beb3"
+    },
+    {
+      "id": "6c37a1be-1893-4b9d-8d4d-aa86215ab455",
+      "name": "补骨脂",
+      "filename": "Psoraleae Fructus1.jpg",
+      "original_sha256": "7b974d1d40e8e2becdc4d21a92f0a63df3bc3fe2955487cf5ec625dd71df2042",
+      "thumbnail_sha256": "3b53184c903270d9dc91f8f2a58cb53779e8a943cfad69eaaef8d6050cee3936"
+    },
+    {
+      "id": "0079400c-7053-4974-b8de-773e3a71166a",
+      "name": "补骨脂",
+      "filename": "Psoraleae Fructus4.jpg",
+      "original_sha256": "bc2c53ef170ae659d7fd784311ceb3e8df0c43ff51b76ac4c31c915fdd643bda",
+      "thumbnail_sha256": "696144515fad7de702902f06c6c978e2e80a1f2d7104bdb68c36dfe3eaf3ebba"
+    },
+    {
+      "id": "da9c4498-384d-46d3-b681-3275bfeb7d31",
+      "name": "补骨脂",
+      "filename": "Psoraleae Fructus8.jpg",
+      "original_sha256": "bdcd8eab3df8ca4645813b5a46f63cd1f823bb14b4a8996db8dda453aac24e36",
+      "thumbnail_sha256": "a2dc00200ac4ff6b0b60099049d52ad769d71ada231ef5d80c6284b4c07b62cf"
+    },
+    {
+      "id": "f7e8bfb0-e7d8-45a6-a66a-1cf4cbd99e2f",
+      "name": "补骨脂",
+      "filename": "Psoraleae Fructus9.jpg",
+      "original_sha256": "2b4f2a3d6e0825e2c11395fddbd94a0c7c59157c141b9342709b8cf214217158",
+      "thumbnail_sha256": "6e415f43c4303c356c1d36cb78532b0cc2021d639d45c3d57e30d1c09338cf8f"
+    },
+    {
+      "id": "21b465da-a273-477f-91e8-5c47ebad7b52",
+      "name": "补骨脂",
+      "filename": "Psoraleae Fructus10.jpg",
+      "original_sha256": "f8c0393bf6aa71f61bf90147d21a43323ff5e8e2032c07b1bafab3e5fdabbcd3",
+      "thumbnail_sha256": "12115589081831c33eedf9d9f813d690fe2d716ae4491430ad937a64109e9d10"
+    },
+    {
+      "id": "54f47618-f4a8-4525-a4c2-9b157060c390",
+      "name": "补骨脂",
+      "filename": "Psoraleae Fructus13.jpg",
+      "original_sha256": "eb794857f0f82052682991db6c785061bdcc91d23c86c0caf816777448eba4d2",
+      "thumbnail_sha256": "564807a0cc71c7836c7e88548c0f56bdadb69594df18b41bfba24f84db06b864"
+    },
+    {
+      "id": "4bc54615-e53a-4aeb-9eb0-fa074731db43",
+      "name": "金樱子",
+      "filename": "Rosae Laevigatae Frucyus0.jpg",
+      "original_sha256": "c560709273ca022afa3ac0aacb19a7bf23ee59293ee08b6cef6bba2a26b7359a",
+      "thumbnail_sha256": "b931299a913583cdb24813fcfa8e87bd834f0a01c6bda528c5ff9b2fb752a4ba"
+    },
+    {
+      "id": "c679c988-77fd-4fef-b4bc-49295072f0cb",
+      "name": "金樱子",
+      "filename": "Rosae Laevigatae Frucyus1.jpg",
+      "original_sha256": "5a4e78d9d21021596e97b16df466dec5980d486f50058378bbd66e4855b31949",
+      "thumbnail_sha256": "464f9f6551e315751c9803245fd56228c5df678b28fd3ee27eefd64fb2e87344"
+    },
+    {
+      "id": "32b9c98d-fa56-454b-b464-c6b7140c9dde",
+      "name": "金樱子",
+      "filename": "Rosae Laevigatae Frucyus4.jpg",
+      "original_sha256": "2839d4bd174be4a08daf58d20508ef65ecd0afafdfe1648a88e817fb90109380",
+      "thumbnail_sha256": "fb8175ba8431775e2cf51ff8749d9999dd955206059ddac486a84bd187abc2c2"
+    },
+    {
+      "id": "aeda617c-231d-43aa-9aea-05a765dc5183",
+      "name": "金樱子",
+      "filename": "Rosae Laevigatae Frucyus5.jpg",
+      "original_sha256": "5ca5d1075b51abcbe719418fe65367eab126ef64bb828a12629a13f33eaff6e3",
+      "thumbnail_sha256": "eb4c635784f14237e0fb30c3ff913e415705dece5ff7f84e50bd18329292e4a2"
+    },
+    {
+      "id": "10fe6210-ec35-4b6b-b3a6-b6820fbca8cf",
+      "name": "金樱子",
+      "filename": "Rosae Laevigatae Frucyus8.jpg",
+      "original_sha256": "17f77d33464615f975360d7f2fe70335c4d05af16f8b459d4a93988e97bd2c80",
+      "thumbnail_sha256": "b69fccb5c16cbfc6be92b65465c310d33a90e5f5e46151dad54a9aebfd3beb3c"
+    },
+    {
+      "id": "18f6fc5e-0582-4886-af97-43b103c56a86",
+      "name": "金樱子",
+      "filename": "Rosae Laevigatae Frucyus9.jpg",
+      "original_sha256": "daab9f7faa77187993c0170fa55cbf82f95f0e3145dcbbd9d40ffa5ed6019422",
+      "thumbnail_sha256": "cd0f7e51e6e4b78b9ff26d2ffd2cc7f0bf314fc1a4e0be6d027cabcc110e4b94"
+    },
+    {
+      "id": "10c459c5-2302-4fba-95f0-b8ae19eb6f17",
+      "name": "覆盆子",
+      "filename": "Rubi Fructus0.jpg",
+      "original_sha256": "54d59bfd7b467524a7964c4d47b2a7432f2a1e08053a1092634add836457e312",
+      "thumbnail_sha256": "e2f0c77800e2f1bdbfbbae08af5d2ab1cbb12281b16a4f502d7cbf1ceb3fc82c"
+    },
+    {
+      "id": "c0e19557-0a77-451d-82f2-e4bf4bfc3305",
+      "name": "覆盆子",
+      "filename": "Rubi Fructus1.jpg",
+      "original_sha256": "4f219176a53a9463a4925997d64358e3f26abe67841afa6020248b5c9069839e",
+      "thumbnail_sha256": "d2755e9500f127547a74792ab277d6a56c679dc84320afa7eda9a1763564baf5"
+    },
+    {
+      "id": "421414b5-4468-4b4e-8377-2a1736cc6941",
+      "name": "覆盆子",
+      "filename": "Rubi Fructus4.jpg",
+      "original_sha256": "e60663fa35688f3bec2fdfb7e841546212128882f2aace302752c160c46a5bf0",
+      "thumbnail_sha256": "d4df18f09734db20bb36faab757346b417694f6913abd3ac37dfbd7b274b1b98"
+    },
+    {
+      "id": "c2761397-c218-43ee-820e-f67dc89c349c",
+      "name": "覆盆子",
+      "filename": "Rubi Fructus5.jpg",
+      "original_sha256": "228297b79e4051dae2e1af30a7f63d19bf46697e7d8635ee2418440a5ab27b3d",
+      "thumbnail_sha256": "5c1793cbb7cbeb66cb6a6e3250380590ec1b062487a9560e5fd35e2c133ca792"
+    },
+    {
+      "id": "934cd59a-f087-4a83-960e-8b154de79565",
+      "name": "覆盆子",
+      "filename": "Rubi Fructus8.jpg",
+      "original_sha256": "e1cc6b06e31b4c0e68f2e2332ed1a1c47ea6b50c9ff046906324decf3e7f72de",
+      "thumbnail_sha256": "57996266a41287fe99d7377a7ae85b65e73196df47036abe3d10006a94b04733"
+    },
+    {
+      "id": "d793ed5e-c28a-4e15-b136-56d219372aad",
+      "name": "覆盆子",
+      "filename": "Rubi Fructus9.jpg",
+      "original_sha256": "9025eaad5c20d62864b656e8d2546d3bf73c37cf10ac3badcfadb7f7bd6ee4b9",
+      "thumbnail_sha256": "66cedf6522486ee52ab81f60058552e698fbe0f3892566c941701bd7b0284fc3"
+    },
+    {
+      "id": "37a0c1d7-34c1-468a-876e-aab5b0ac7e06",
+      "name": "五味子",
+      "filename": "Schisandrae Chinensis Fructus1.jpg",
+      "original_sha256": "6d791fd86b5814d561d68e1df8fa4d07ff221ba516c41461939f1ae5d3dff43b",
+      "thumbnail_sha256": "f20aef52ece7bbfb1b4564d76f71b8b35bd9e853d3afae8341deaa218e125a4c"
+    },
+    {
+      "id": "1b407250-e80e-4138-b00d-67ea672442bb",
+      "name": "五味子",
+      "filename": "Schisandrae Chinensis Fructus4.jpg",
+      "original_sha256": "f9e0cc2fc889fe3a91b112610160c3a0318dc959bef717a41179e2cdcd63184f",
+      "thumbnail_sha256": "e9a6f6b49996944df14187650481b5ad0866d5463ad3e57220ce41440b6bcd2a"
+    },
+    {
+      "id": "d1dd667f-6b5e-4572-a7d0-2f50748ca494",
+      "name": "五味子",
+      "filename": "Schisandrae Chinensis Fructus5.jpg",
+      "original_sha256": "4d897ac4b4401135f11058ad1a03d0d685aec8c686ffe619822f80d404c0bee8",
+      "thumbnail_sha256": "30fecb33d7c4b85e49bbf9b4a7c27865835006069405d76eb5257d428e203b4b"
+    },
+    {
+      "id": "9f9d3aed-63cd-418f-b538-0e9f07ab6a1b",
+      "name": "五味子",
+      "filename": "Schisandrae Chinensis Fructus8.jpg",
+      "original_sha256": "c3781d235179d2b3043981412164c20017a7c733237cb4fba1a87305092aca59",
+      "thumbnail_sha256": "2ff29a08e870f17fba1708f38d5c52d2bc9467efc913e713c41f05b22a9d598d"
+    },
+    {
+      "id": "c1c0ebb1-b0d2-42f6-9e80-3f173c6547e6",
+      "name": "五味子",
+      "filename": "Schisandrae Chinensis Fructus9.jpg",
+      "original_sha256": "a780068036cce8b7d4303496aa3c21fc464eb9b9d9545f3b88a569318436e570",
+      "thumbnail_sha256": "df6de535d10e99b6cf80d82c79c8cf698a30a1c6214265c8439c6356033ec767"
+    },
+    {
+      "id": "00affc0d-ac42-415c-84af-8f679436bcdf",
+      "name": "五味子",
+      "filename": "Schisandrae Chinensis Fructus10.jpg",
+      "original_sha256": "4b0bb67a2c56933307bcdab0a5d20026891b30c470e67490d2fc707bcde684eb",
+      "thumbnail_sha256": "5f576c107e961782d88eaa66601dd024833e063c20cc182869cd731b46bc1f9b"
+    },
+    {
+      "id": "9fa8e74d-2bb2-43e1-ab90-7573834c3c83",
+      "name": "五味子",
+      "filename": "Schisandrae Chinensis Fructus13.jpg",
+      "original_sha256": "c7507b70ee33b987d2eec455461ad5d7a1ce451400091f32345263b80446768d",
+      "thumbnail_sha256": "e8201cde4d187f8e212bd17dd9e1dbd48ff787bf2652181a25850ccb849cf9a6"
+    },
+    {
+      "id": "c5881aba-52f0-405e-ad67-58a425275f19",
+      "name": "川楝子",
+      "filename": "Toosendan Fructus0.jpg",
+      "original_sha256": "e667c6d4806d1c685782e7888114de34ef2c22518729d6b9092000d96e66179b",
+      "thumbnail_sha256": "e40d71f879fbe653647482802b181fe348b7f887df0d4e72b6db3c63a6bcc06d"
+    },
+    {
+      "id": "5849e2d2-794d-4f1c-8662-34156632e116",
+      "name": "川楝子",
+      "filename": "Toosendan Fructus1.jpg",
+      "original_sha256": "19a14ea124ea126977c2d16635eeabc486c4d23826b927de1293bdc75992a18a",
+      "thumbnail_sha256": "d19b037babe94391745ee677660185d5ba61ef237d402541a4d110234a8ad95c"
+    },
+    {
+      "id": "2e874c37-8deb-44e5-a330-9ba51379c15c",
+      "name": "川楝子",
+      "filename": "Toosendan Fructus5.jpg",
+      "original_sha256": "d69bef89a5efb6dbfc9266980927fee50f5e16f001830bba5df02156d0425001",
+      "thumbnail_sha256": "269f729ac56308360b3d0002501509c25aa17d7874eb487b355c467e606ab36c"
+    },
+    {
+      "id": "ab918f4e-09ce-42f6-975a-152cefe65a61",
+      "name": "川楝子",
+      "filename": "Toosendan Fructus8.jpg",
+      "original_sha256": "aa895ab3b38e74cb5826d9625f369b12ba574e661b4434d7687c79f7bd7f7002",
+      "thumbnail_sha256": "48d8c70919e04431645f776cd96682bfea894d0e13ba3011c41dd9383a968bcd"
+    },
+    {
+      "id": "f73fc754-43d1-4de9-a4e4-c8ce70347182",
+      "name": "川楝子",
+      "filename": "Toosendan Fructus9.jpg",
+      "original_sha256": "57994636361d893e351b7f39f9b1a2cf69dd1edca46a971864716da70cd975fc",
+      "thumbnail_sha256": "296122c1a566516bd2341d6e9388cfc1b3ca347d2f474b01a43f94b4b4a5bf3a"
+    },
+    {
+      "id": "b83ee07a-85c3-4779-97b2-e94078d34db7",
+      "name": "瓜蒌皮",
+      "filename": "Trichosanthis Pericarpoium0.jpg",
+      "original_sha256": "efcb5aa1c3a712e5424f4fd87a7330e678900086fc97e15cf665a2c351438654",
+      "thumbnail_sha256": "3b9794e427f52e3e933ec2ae4ad0c3b344a1d92cca12d8d3df2c6d80ba1cd790"
+    },
+    {
+      "id": "e6aed013-7a04-43b8-9d7e-af6800ebe92a",
+      "name": "瓜蒌皮",
+      "filename": "Trichosanthis Pericarpoium1.jpg",
+      "original_sha256": "d91d5ab5d9c7a6a5008422f7fead2afe1d40273a5af1eeed4828f277d65638b3",
+      "thumbnail_sha256": "9c16da3dbb4b3479448e3b0105a140654de18bdd319f7137a4a06dfdd93933b9"
+    },
+    {
+      "id": "fd4ffaf2-e073-409b-90ad-8df4af4ed48c",
+      "name": "瓜蒌皮",
+      "filename": "Trichosanthis Pericarpoium4.jpg",
+      "original_sha256": "272ba8860c610fb0114c3a19fbf94bf5b22759a99ba6c1f9145acaf7cb3b4a55",
+      "thumbnail_sha256": "1d99d8b95a77f8d6d5fbfdc445b739dfea1776f84cbff5d62a098bd0c193ab7a"
+    },
+    {
+      "id": "7237d424-ad5c-4d3b-9981-95fb93814ae1",
+      "name": "瓜蒌皮",
+      "filename": "Trichosanthis Pericarpoium5.jpg",
+      "original_sha256": "cd484c6a14e3a6a21470e144bd08380a47d77f54e0354f8752a5c193ff9aee31",
+      "thumbnail_sha256": "b799653065f9b9a5fa5798ed2406cc45e096d1e1f4760700246886172c47ae32"
+    },
+    {
+      "id": "e6933b34-12f3-4df0-9322-13b598a81a8f",
+      "name": "瓜蒌皮",
+      "filename": "Trichosanthis Pericarpoium8.jpg",
+      "original_sha256": "a937f6417b8a2bacaf4ed74f74ee4ef86be390cb80bf120179175887559916d0",
+      "thumbnail_sha256": "21f4adeb9dd03b3ba4fecd94bf2d41a8e2a8a7c3d07cbe6e565f8b1da80481d7"
+    },
+    {
+      "id": "dd5b88e7-5dcd-42d0-b315-1b96d24364cb",
+      "name": "瓜蒌皮",
+      "filename": "Trichosanthis Pericarpoium9.jpg",
+      "original_sha256": "b141cec24179d5bd99edf75c3a75427e8b48c4b88acb2c9d20c4889a86a75e7b",
+      "thumbnail_sha256": "06cdc9c0646a5da46ee44fac97e0eaa5dfa5354e42f06024fd297a852fcf3cf0"
+    }
+  ]
+}

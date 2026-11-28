@@ -1,0 +1,7 @@
+{
+  "verified_named_tensors": 399,
+  "generated_position_buffers": [
+    "text_model.embeddings.position_ids",
+    "vision_model.embeddings.position_ids"
+  ]
+}

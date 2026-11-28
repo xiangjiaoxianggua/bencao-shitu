@@ -1,0 +1,189 @@
+{
+  "router.pt": {
+    "bytes": 791901,
+    "sha256": "c926bd88139e4d61850c606d7fc0d67f7969cd7c0a5d18f95c49f493b02b1c3a"
+  },
+  "acupoint/frontal_atlas.json": {
+    "bytes": 521,
+    "sha256": "03c266c8bd65bfe5a8f31b5764abb9be42e262abe4234588743893ef18592199"
+  },
+  "detection/region_head.npz": {
+    "bytes": 165491,
+    "sha256": "e2e3cf6aadd273e8d9c2f1a4d41b7498554146a81f2103af40d4a337195fbeaa"
+  },
+  "fruit/calibration.json": {
+    "bytes": 43,
+    "sha256": "90e5b7ebdee4333fa9d2149b4b82a1d9a5bc29ceeab76320d6fe6b96ae1ed625"
+  },
+  "fruit/fruit.npz": {
+    "bytes": 23194,
+    "sha256": "357a2c2d0de8d83e2de6180067d4393f561e0742e4cc1f3d6c8027d5285aacb2"
+  },
+  "herb163/labels.json": {
+    "bytes": 2373,
+    "sha256": "2a56f3cbdbbbbb3af4a142f2d5edf58c910cb45af03c4b88192b66aa552c3d0a"
+  },
+  "tcmp/labels.json": {
+    "bytes": 4487,
+    "sha256": "184d92ee5b73ef3af6c87006e38e310d645bb3b65c32f83381bfc2591ae1d611"
+  },
+  "qwen/chat_template.jinja": {
+    "url": "https://huggingface.co/Qwen/Qwen3.5-0.8B/resolve/2fc06364715b967f1860aea9cf38778875588b17/chat_template.jinja",
+    "bytes": 7755,
+    "sha256": "273d8e0e683b885071fb17e08d71e5f2a5ddfb5309756181681de4f5a1822d80"
+  },
+  "qwen/config.json": {
+    "url": "https://huggingface.co/Qwen/Qwen3.5-0.8B/resolve/2fc06364715b967f1860aea9cf38778875588b17/config.json",
+    "bytes": 2907,
+    "sha256": "b90b86f35c8e6925ef74ee04d0e758f0a845c83a42089ad82bbaa948de9b4204"
+  },
+  "qwen/merges.txt": {
+    "url": "https://huggingface.co/Qwen/Qwen3.5-0.8B/resolve/2fc06364715b967f1860aea9cf38778875588b17/merges.txt",
+    "bytes": 3353259,
+    "sha256": "a9d356d7bdf1ef4949e3e748e95b8e10ad9d4e2e838eddc38a0a7b6b94d1db8d"
+  },
+  "qwen/model.safetensors-00001-of-00001.safetensors": {
+    "url": "https://huggingface.co/Qwen/Qwen3.5-0.8B/resolve/2fc06364715b967f1860aea9cf38778875588b17/model.safetensors-00001-of-00001.safetensors",
+    "bytes": 1746942600,
+    "sha256": "04b1c301231dd422b8860db31311ab2721511346a32cb1e079c4c4e5f1fe4696"
+  },
+  "qwen/model.safetensors.index.json": {
+    "url": "https://huggingface.co/Qwen/Qwen3.5-0.8B/resolve/2fc06364715b967f1860aea9cf38778875588b17/model.safetensors.index.json",
+    "bytes": 50900,
+    "sha256": "d8a08838a613b025eb7952ed9db11696213e57e76a375661ef5c12f9dd5dcf4e"
+  },
+  "qwen/preprocessor_config.json": {
+    "url": "https://huggingface.co/Qwen/Qwen3.5-0.8B/resolve/2fc06364715b967f1860aea9cf38778875588b17/preprocessor_config.json",
+    "bytes": 390,
+    "sha256": "27225450ac9c6529872ee1924fcb0962ff5634834f817040f444118116f4e516"
+  },
+  "qwen/tokenizer.json": {
+    "url": "https://huggingface.co/Qwen/Qwen3.5-0.8B/resolve/2fc06364715b967f1860aea9cf38778875588b17/tokenizer.json",
+    "bytes": 12807982,
+    "sha256": "5f9e4d4901a92b997e463c1f46055088b6cca5ca61a6522d1b9f64c4bb81cb42"
+  },
+  "qwen/tokenizer_config.json": {
+    "url": "https://huggingface.co/Qwen/Qwen3.5-0.8B/resolve/2fc06364715b967f1860aea9cf38778875588b17/tokenizer_config.json",
+    "bytes": 16709,
+    "sha256": "49e2b6e395f959f077f1e992b338919c0d4a9732fc6e613995e06557f843500c"
+  },
+  "qwen/video_preprocessor_config.json": {
+    "url": "https://huggingface.co/Qwen/Qwen3.5-0.8B/resolve/2fc06364715b967f1860aea9cf38778875588b17/video_preprocessor_config.json",
+    "bytes": 385,
+    "sha256": "7768af27c1fafa9cc9011c1dc20067e03f8915e03b63504550e11d5066986d13"
+  },
+  "qwen/vocab.json": {
+    "url": "https://huggingface.co/Qwen/Qwen3.5-0.8B/resolve/2fc06364715b967f1860aea9cf38778875588b17/vocab.json",
+    "bytes": 6722759,
+    "sha256": "ce99b4cb2983d118806ce0a8b777a35b093e2000a503ebde25853284c9dfa003"
+  },
+  "herb163/model.onnx": {
+    "url": "https://raw.githubusercontent.com/mengze666/Image-recognition-of-Chinese-herbal-medicine/a1cd34754ab6e7441a4343e82daae3ae71b27c12/static/models/model.onnx",
+    "bytes": 95624927,
+    "sha256": "c163cbb81c1dcd2489d3de8b1e6f2626cd16b48dabaac7f9cf031b590319d2ae"
+  },
+  "tcmp/pytorch_model.bin": {
+    "bytes": 96801869,
+    "sha256": "125264387a1bb1ea6a624cd4e8e6ca5c65f1ea876827f37624461dcebdcd4414",
+    "url": "https://huggingface.co/winycg/TCMP_CLS_MODEL/resolve/645540e930b37a6babd725a60d01d49a5c110a7d/pytorch_model.bin"
+  },
+  "acupoint/yunet_2023mar.onnx": {
+    "bytes": 232589,
+    "sha256": "8f2383e4dd3cfbb4553ea8718107fc0423210dc964f9f4280604804ed2552fa4",
+    "url": "https://media.githubusercontent.com/media/opencv/opencv_zoo/48b10fa505aeb51fbd127fc60a5c660040e823b7/models/face_detection_yunet/face_detection_yunet_2023mar.onnx"
+  },
+  "tongue/model.safetensors": {
+    "bytes": 344394412,
+    "sha256": "02616418f496e68096355079c88fa418fb3450bed6e5b6e082b8fde9cfc1f80f",
+    "url": "https://huggingface.co/e1010101/vit-384-tongue-image-segmented-augmented/resolve/ce2bc43cd31e6c7bbe614ae730517ba655109d55/model.safetensors"
+  },
+  "tongue/config.json": {
+    "bytes": 798,
+    "sha256": "d75ca097714be4ad8ef01963e2abb51ca47dee331e73f7984e15aff29957b00e",
+    "url": "https://huggingface.co/e1010101/vit-384-tongue-image-segmented-augmented/resolve/ce2bc43cd31e6c7bbe614ae730517ba655109d55/config.json"
+  },
+  "tongue/preprocessor_config.json": {
+    "bytes": 160,
+    "sha256": "1b04f2e6cbd820aa13cee6c06ab77aae772145a352ef3f13cbe9f35d9916b942",
+    "url": "https://huggingface.co/e1010101/vit-384-tongue-image-segmented-augmented/resolve/ce2bc43cd31e6c7bbe614ae730517ba655109d55/preprocessor_config.json"
+  },
+  "ocr/PP-OCRv5_mobile_det/inference.json": {
+    "bytes": 229777,
+    "sha256": "05feef1acb00aa4cd7362b15f7f501fc4f99d7b1fa73c1c871e0c7b1504b0f5c",
+    "url": "https://huggingface.co/PaddlePaddle/PP-OCRv5_mobile_det/resolve/0d63e78e2b680928f6b1747d76a08db6e645efb7/inference.json"
+  },
+  "ocr/PP-OCRv5_mobile_det/inference.pdiparams": {
+    "bytes": 4692937,
+    "sha256": "afa1820cb16c1fd0dad589d0f8b389139061c1ef6d68019685fd07be997dda5b",
+    "url": "https://huggingface.co/PaddlePaddle/PP-OCRv5_mobile_det/resolve/0d63e78e2b680928f6b1747d76a08db6e645efb7/inference.pdiparams"
+  },
+  "ocr/PP-OCRv5_mobile_det/inference.yml": {
+    "bytes": 903,
+    "sha256": "98069072e1b6b37d727fd9d9f11725faa46d6ea0de012f2ed26caea011c37699",
+    "url": "https://huggingface.co/PaddlePaddle/PP-OCRv5_mobile_det/resolve/0d63e78e2b680928f6b1747d76a08db6e645efb7/inference.yml"
+  },
+  "ocr/PP-OCRv5_mobile_det/config.json": {
+    "bytes": 2871,
+    "sha256": "7ac1c33f377ba58561f4b89d3180b6add2b7c5c60a4edac90fa4e0ceccdc6665",
+    "url": "https://huggingface.co/PaddlePaddle/PP-OCRv5_mobile_det/resolve/0d63e78e2b680928f6b1747d76a08db6e645efb7/config.json"
+  },
+  "ocr/PP-OCRv5_mobile_rec/inference.json": {
+    "bytes": 217724,
+    "sha256": "24587345250c7332d0fc6f9a44e794d078cdaeb64c302fef906f325619de2569",
+    "url": "https://huggingface.co/PaddlePaddle/PP-OCRv5_mobile_rec/resolve/682f20538d8c086cb2128e5cfac775e6c4904e85/inference.json"
+  },
+  "ocr/PP-OCRv5_mobile_rec/inference.pdiparams": {
+    "bytes": 16458665,
+    "sha256": "2460da90875937c94db97eba74ae3d9e5d4c4c57c42f1f41531c09a26bcc771a",
+    "url": "https://huggingface.co/PaddlePaddle/PP-OCRv5_mobile_rec/resolve/682f20538d8c086cb2128e5cfac775e6c4904e85/inference.pdiparams"
+  },
+  "ocr/PP-OCRv5_mobile_rec/inference.yml": {
+    "bytes": 148345,
+    "sha256": "5dfeb2777f6d0db8177d8128a8acfcf6e6276dc4ac73ea3bf0dc06d6a5e85d8e",
+    "url": "https://huggingface.co/PaddlePaddle/PP-OCRv5_mobile_rec/resolve/682f20538d8c086cb2128e5cfac775e6c4904e85/inference.yml"
+  },
+  "ocr/PP-OCRv5_mobile_rec/config.json": {
+    "bytes": 352253,
+    "sha256": "6df1587ae056f0b987125fc894b17f62ae3a12644fa2488d108f19377da9c1a8",
+    "url": "https://huggingface.co/PaddlePaddle/PP-OCRv5_mobile_rec/resolve/682f20538d8c086cb2128e5cfac775e6c4904e85/config.json"
+  },
+  "fruit/names118.json": {
+    "bytes": 1791,
+    "sha256": "464f9a4dc435a010d353c9bb60f41fc01f1c4d4d01650bda3e9afa22226844be"
+  },
+  "fruit/text118.npz": {
+    "bytes": 121352,
+    "sha256": "a4e576de138810a244687a070eda12cfb7d85b25e2c0b6c5df1fa9353be52041"
+  },
+  "fruit/vision.safetensors": {
+    "bytes": 172406448,
+    "sha256": "c2cf47d307018d0b95e4726b76ef6823f1f261f3ff3e640bfdc75b5500ce9841",
+    "generated_by": "prepare_fruit_vision"
+  },
+  "fruit/pharmacy_range.npz": {
+    "bytes": 20752,
+    "sha256": "aac18be24d06bb28c7ae8f673ff54f2af3d78ef206d0ff8a6f11068c5bc98a7e"
+  },
+  "herb163/names782.json": {
+    "bytes": 9746,
+    "sha256": "46aa0841e4ab61ca9b724a3c9744ec0a60e0d5fa1657fd8453c3a3ac7187af15"
+  },
+  "herb163/nb_pharmacy.npz": {
+    "bytes": 176281,
+    "sha256": "06de453ce808e063a61f8affbc8dc3a6e73889d795cf5e08a6956cee2a3974ef"
+  },
+  "herb163/text782.npz": {
+    "bytes": 801288,
+    "sha256": "c163e91b7961f5efafb87dae26a073d88e1f34cb5b18dab95c1428f2e04eaa27"
+  },
+  "herb163/dinov2/config.json": {
+    "sha256": "1809f83e3bdb1609a501a610ad4a742f4fd8ae44d72ca4aa0df52d1f2ac8628d",
+    "bytes": 547,
+    "url": "https://huggingface.co/facebook/dinov2-small/resolve/ed25f3a31f01632728cabb09d1542f84ab7b0056/config.json?download=true"
+  },
+  "herb163/dinov2/model.safetensors": {
+    "sha256": "ae1e99fcefd534ed978cdeb8326f08030c96e28b7a81ffcbc98a857c84d14be1",
+    "bytes": 88249960,
+    "url": "https://huggingface.co/facebook/dinov2-small/resolve/ed25f3a31f01632728cabb09d1542f84ab7b0056/model.safetensors?download=true"
+  }
+}

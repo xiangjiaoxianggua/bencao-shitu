@@ -1,0 +1,8 @@
+{
+  "id": "qr",
+  "domain": "qr",
+  "kinds": ["qr_text"],
+  "cost": 1.0,
+  "keywords": ["二维码", "QR码", "QR code"],
+  "entry": "adapter.py:observe"
+}
